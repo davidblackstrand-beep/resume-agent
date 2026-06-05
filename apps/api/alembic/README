@@ -1,0 +1,7 @@
+Generic single-database configuration for resume-agent API.
+
+Run from `apps/api`:
+
+```bash
+alembic upgrade head
+```
